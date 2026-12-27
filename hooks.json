@@ -1,0 +1,50 @@
+{
+  "feishu-notifier": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 -B ./scripts/hook_dispatch.py",
+        "timeout": 5
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python3 -B ./scripts/hook_dispatch.py",
+        "timeout": 5
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "ask_question|ask_custom_permission|run_command|write_file|edit_file|read_file|call_mcp_tool",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -B ./scripts/hook_dispatch.py",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "ask_question|ask_custom_permission|run_command|write_file|edit_file|read_file|call_mcp_tool",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -B ./scripts/hook_dispatch.py",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 -B ./scripts/hook_dispatch.py",
+        "timeout": 5
+      }
+    ]
+  }
+}

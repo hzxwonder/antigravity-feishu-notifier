@@ -1,0 +1,24 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Local runtime state, secrets, and logs (never commit!)
+secrets.json
+state.json
+settings.json
+*.log
+queue/
+inflight/
+.env
+.env.*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

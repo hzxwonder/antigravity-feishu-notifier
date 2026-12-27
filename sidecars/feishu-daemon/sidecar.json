@@ -1,0 +1,29 @@
+{
+  "display_name": "飞书任务通知长连接守护进程",
+  "description": "使用飞书官方 OpenAPI 与 WebSocket 长连接推送 Antigravity 任务状态卡片，并支持通过官方 agentapi 远程续聊（不自动放行权限弹窗）。",
+  "command": "/bin/bash",
+  "args": [
+    "./run.sh"
+  ],
+  "env": {
+    "FEISHU_APP_ID": "${FEISHU_APP_ID}",
+    "FEISHU_APP_SECRET": "${FEISHU_APP_SECRET}"
+  },
+  "restart_policy": "always",
+  "arguments": [
+    {
+      "key": "FEISHU_APP_ID",
+      "description": "飞书开放平台企业自建应用的 App ID（以 cli_ 开头）",
+      "string_arg": {
+        "placeholder": "cli_xxxxxxxxxxxxxxxx"
+      }
+    },
+    {
+      "key": "FEISHU_APP_SECRET",
+      "description": "飞书开放平台企业自建应用的 App Secret（仅存于本机 Antigravity 配置，切勿外泄）",
+      "string_arg": {
+        "placeholder": "粘贴 App Secret"
+      }
+    }
+  ]
+}

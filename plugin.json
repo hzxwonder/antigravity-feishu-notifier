@@ -1,0 +1,18 @@
+{
+  "name": "feishu-notifier",
+  "displayName": "Antigravity 飞书任务通知 (Feishu Notifier)",
+  "version": "1.0.0",
+  "description": "Monitor local Google Antigravity tasks (automated task start, final completion, errors, user-input prompts, and 10s unexecuted-command approval waits) and push expandable Feishu Card JSON 2.0 notifications via official OpenAPI & WebSocket long connection, with safe opt-in remote reply.",
+  "author": {
+    "name": "hzxwonder",
+    "url": "https://github.com/hzxwonder"
+  },
+  "homepage": "https://github.com/hzxwonder/antigravity-feishu-notifier",
+  "repository": "https://github.com/hzxwonder/antigravity-feishu-notifier",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "检查飞书通知插件状态，给我看 6 位绑定验证码",
+    "发一条测试卡片到我的飞书，验证通知链路是否正常",
+    "调整飞书通知设置：切换隐私极简模式、静音或 Turbo 免审查项目"
+  ]
+}
