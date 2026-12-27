@@ -2,7 +2,7 @@
   "name": "feishu-notifier",
   "displayName": "Antigravity 飞书任务通知 (Feishu Notifier)",
   "version": "1.0.0",
-  "description": "Monitor local Google Antigravity tasks (automated task start, final completion, errors, user-input prompts, and 10s unexecuted-command approval waits) and push expandable Feishu Card JSON 2.0 notifications via official OpenAPI & WebSocket long connection, with safe opt-in remote reply.",
+  "description": "Monitor local Google Antigravity tasks (automated start, completion, errors, user-input prompts, and 10s unexecuted-command waits) and push expandable Feishu Card JSON 2.0 notifications via official OpenAPI & WebSocket long connection, with quote-reply continuation.",
   "author": {
     "name": "hzxwonder",
     "url": "https://github.com/hzxwonder"
